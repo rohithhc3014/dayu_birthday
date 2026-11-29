@@ -296,7 +296,7 @@ music: {
     },
     {
       id: 2,
-      songTitle: 'Ninna Kanda',
+      songTitle: 'Ninna Kanda kshana',
       artist: 'Kunal Ganjawala',
       src: '/music/song-02.mpeg',
     },
@@ -306,6 +306,12 @@ music: {
       artist: 'Sid Sriram',
       src: '/music/song-03.mpeg',
     },
+    {
+  id: 4,
+  songTitle: 'Kannina Paribhashe',
+  artist: 'Kannada Love Song ❤️',
+  src: '/music/song-04.mpeg',
+},
   ],
 
   note: `Some feelings are too beautiful to explain in words...
@@ -317,8 +323,6 @@ YOU ARE THE MOST BEAUTIFUL FEELING MY HEART HAS EVER KNOWN. ❤️🎶`,
 },
 
 
- 
-
 cake: {
   heading: "Tonight, Every Star Shines Just for You, My Love! 🌙✨",
 
@@ -328,13 +332,16 @@ cake: {
 
   buttonText: "Make Your Wish, My Forever Princess 🕯️💗",
 
+  instruction: "Close your eyes, make your sweetest wish, and let your heart believe. ❤️✨",
+
+  wishReveal: "If I could make one wish tonight, it would be to keep seeing your smile forever. ❤️✨",
+
   finalMessage: "If the universe gave me one wish tonight, I wouldn't ask for a thousand stars, a million dreams or all the treasures in the world. I would ask for one simple thing: may that beautiful smile of yours never disappear. May your heart always feel loved, your eyes always sparkle with happiness, and every dream you carry quietly inside come true. You deserve a love as endless as the sky and a happiness that never finds an ending. ❤️",
 
   completionMessage: "And just like that, the little flames have gone out... but my love for you will never fade, never grow dim, and never run out. If I could, I would put a candle in the sky for every reason I adore you. You are my favourite hello, my sweetest thought, my most beautiful memory, and the dream I never want to wake up from. HAPPY BIRTHDAY, MY DAYUU! I LOVE YOU BEYOND FOREVER. 🥹💗🌙",
 
   replayText: "One More Wish, One More Beautiful Memory With You 💞",
 },
-
 
 secretGift: {
   heading: 'A Little Piece of My Heart, Wrapped Just for You 💝',
